@@ -24,12 +24,17 @@ The add-on provides basic news reading and management functionality such as:
 
 ## System Requirements
 
-Freeplane 1.5.20 or later
+* Freeplane 1.5.20 or later
+* Java Runtime with _Cryptographic Extensions_ installed. See [[Add-On Installation]] for details.
 
 ## Support Information
 
-* **Add-On Installation**:
-* **Tutorial**: 
+* [[Add-On Installation]]
+* **Tutorials**
+  * [[Creating a News Channel]]
+  * [[Reading News]]
+  * [[Styling Item, Channel and Group Nodes]]
+  
 * **Reporting defects and feature requests**: If you found a bug or want a new feature, please create
   a new [Issue](https://github.com/WetHat/freeplane-addon-newsreader/issues)
 
