@@ -7,7 +7,7 @@ The _WetHat Newsreader_ add-on for the [Freeplane](https://www.freeplane.org/wik
 <img align="middle" src="https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/whNewsreader.png" />
 <b>Download latest release</b>: <a href="https://github.com/WetHat/freeplane-addon-newsreader/releases/download/v0.1.2/WetHatNewsreader-0.1.2.addon.mm">WetHatNewsreader-0.1.2.addon.mm</a>
 
->>> See [Releases](https://github.com/WetHat/freeplane-addon-newsreader/releases) for
+... See [Releases](https://github.com/WetHat/freeplane-addon-newsreader/releases) for
 release notes and history.
 
 ## Feature Summary
