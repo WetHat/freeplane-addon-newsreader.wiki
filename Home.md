@@ -6,6 +6,8 @@ The _WetHat Newsreader_ add-on for the [Freeplane](https://www.freeplane.org/wik
 
 **Download latest release**: [WetHatNewsreader-0.1.2.addon.mm](https://github.com/WetHat/freeplane-addon-newsreader/releases/download/v0.1.2/WetHatNewsreader-0.1.2.addon.mm)
 
+... ![Logo](images/whNewsreader.png)
+
 ## Feature Summary
 
 The addon provides basic news reading and management functionality such as:
