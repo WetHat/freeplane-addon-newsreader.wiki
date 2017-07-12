@@ -32,6 +32,7 @@ The add-on provides basic news reading and management functionality such as:
 * [[Add-On Installation]]
 * **Tutorials**
   * [[Creating a News Channel]]
+  * [[Organizing News Channels]]
   * [[Reading News]]
   * [[Styling Item, Channel and Group Nodes]]
   
