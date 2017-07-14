@@ -23,7 +23,7 @@ To create a _channel_ group:
    ![Channel Group](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/NewChannelGroup.png)
    
 3. Change title and otionaly add a descrition
-4. Add channels to this group (see [[Creating a News Channel] on how to do that)
+4. Add channels to this group (see [[Creating a News Channel]] on how to do that)
 
    
  
