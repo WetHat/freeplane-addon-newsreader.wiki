@@ -54,6 +54,4 @@ To create a new channel follow steps:
       
       **Note**: On first update the node' core text is automatically changed to the channel's title.
       
-      To read the mews content of an news item, click on the node's link or open the note window:
-      
-      ![Item content](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/ItemDetails.png)
+      See [[Reading News]] on how to read news and mark them as _read_.
