@@ -36,8 +36,10 @@ The add-on provides basic news reading and management functionality such as:
   * [[Reading News]]
   * [[Styling Item, Channel and Group Nodes]]
   
-* **Reporting defects and feature requests**: If you found a bug or want a new feature, please create
-  a new [Issue](https://github.com/WetHat/freeplane-addon-newsreader/issues)
+* **Reporting defects and feature requests**: If you think the _WetHat Newsreader_ does not work as it should,
+  please go to the [[Newsreader Troubleshooting]] page and check for a known solution.
+  In case you want a new feature, or have an idea how to improve the newsreader, please create
+  a new [Issue](https://github.com/WetHat/freeplane-addon-newsreader/issues).
 
 
 
