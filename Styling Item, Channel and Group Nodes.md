@@ -17,15 +17,19 @@ To hide the attributes you can use the Freeplane _Attribute Manager_ in the foll
    
    This will change the appearance of attributes like so:
    
-   ![Hiddenn Attributes](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/HiddenAttributes.png)
+   ![Hidden Attributes](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/HiddenAttributes.png)
    
- # Creating node specific, styles
+# Creating node specific, styles
  
- In this chapter we are going to demonstrate how to generate conditional styles which change the appearance of
- nodes in the news and channel hierarchy dendepending on the number or unread items.
+In this chapter we are going to demonstrate how to generate conditional styles which change the appearance of
+nodes in the news and channel hierarchy depending on the number or unread items. To support conditional styling
+each node of the newschannel hierarch has a _Node Type_ attribute with one of the values: `RSSitem`, `RSSchannel`,
+or `RSSchannelGroup`.
  
- TO BE WRITTEN 
-   
-
-
-
+1. We are going to need 6 styles; 2 styles for each node type (news item, channel, channel group). The 2 styles
+   for each node will be conditionally activated depending on the number of unread items. Use
+   `Format->Manage Styles->Edit Styles` and create the 6 styles. For example you could create styles with
+   following names:
+   * For nodes of type `RSSItem`: _RSSitem_ and _RSSitemRead_
+   * For nodes of type `RSSchannel`: _RSSchannel_ and _RSSchannelNoNews_
+   * For nodes of type `RSSchannelGroup`: _RSSchannelGroup_ and _RSSchannelGroupNoNews_
