@@ -48,7 +48,7 @@ To create a new channel follow steps:
    4. Update the channel. Execute `Tools->RSS News->Update Newsfeeds`or hit the _F5_ shortcut key.
       This downloads the newest items up to the specified limit:
       
-      ![Items](images/Items.png)
+      ![Items](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/Items.png)
       
       Execute the _Update Newsfeeds_ again whenever you want to check a feed for new items.
       
