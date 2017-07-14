@@ -7,7 +7,7 @@ To create a new channel follow steps:
    See also [[Organizing News Channels]] to organize channels in a
    conventient way
    
-2. Execute the action `Tools->RSS News->New Channel`. THis generates a new, unconfigured news channel node:
+2. Execute the action `Tools->RSS News->New Channel`. This generates a new, unconfigured news channel node:
 
    ![New Channel](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/NewChannel.png)
    
