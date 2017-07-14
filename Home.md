@@ -10,6 +10,9 @@ The _WetHat Newsreader_ add-on for the [Freeplane](https://www.freeplane.org/wik
 ... See [Releases](https://github.com/WetHat/freeplane-addon-newsreader/releases) for
 release notes and history.
 
+**Note**: The newsreader add-on is _experimental_! It has basic news channel reading and management functionality and
+it also has plenty of _rough edges_. If you like the idea of managing and reading news in Freeplane, you are very much welcome to [submit feature requests and bugs](https://github.com/WetHat/freeplane-addon-newsreader/issues).  
+
 ## Feature Summary
 
 The add-on provides basic news reading and management functionality such as:
