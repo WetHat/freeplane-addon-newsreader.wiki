@@ -44,6 +44,9 @@ The add-on provides basic news reading and management functionality such as:
   In case you want a new feature, or have an idea how to improve the newsreader, please create
   a new [Issue](https://github.com/WetHat/freeplane-addon-newsreader/issues).
 
+## Screenshot
+
+![RSSfeed](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/intro.png)
 
 
 
