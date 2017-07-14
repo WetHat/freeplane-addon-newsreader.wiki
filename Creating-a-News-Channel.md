@@ -56,4 +56,4 @@ To create a new channel follow steps:
       
       To read the mews content of an news item, click on the node's link or open the note window:
       
-      ![Item content](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/ItemsDetails.png)
+      ![Item content](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/ItemDetails.png)
