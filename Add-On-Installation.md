@@ -2,6 +2,11 @@
 1. download the latest version from the [Releases](https://github.com/WetHat/freeplane-addon-newsreader/releases) page,
    or the Freeplane [Add-Ons (install)](https://www.freeplane.org/wiki/index.php/Add-ons) page.
 2. follow the instructions in the _Installing and Add-On_ section of the [Add-Ons (install)](https://www.freeplane.org/wiki/index.php/Add-ons) page.
+3. Since this add-on is still experimental, increase the number of Freeplane backups:
+   1. In Freeplane go to `Tools->Preferences`
+   2. Locate the _Automatic save_ section
+   3. Increase the number of _Kept backup files_ to 5 or higher. This should give you some
+      additional protection against data loss in the unlikely case that something dramatic happened.
 
 # Java Cryptography Extension (JCE)
 
