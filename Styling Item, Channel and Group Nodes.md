@@ -15,7 +15,7 @@ To hide the attributes you can use the Freeplane _Attribute Manager_ in the foll
 4. Click _OK_
 3. Execute action `View->Node attributes->Show selected attributes`
    
-   This will change the appearance like so:
+   This will change the appearance of attributes like so:
    
    ![Hiddenn Attributes](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/HiddenAttributes.png)
    
