@@ -1,5 +1,6 @@
 # To install the _WetHat Newsreader_ add-on:
-1. download the latest version from the [Releases](https://github.com/WetHat/freeplane-addon-newsreader/releases) page.
+1. download the latest version from the [Releases](https://github.com/WetHat/freeplane-addon-newsreader/releases) page,
+   or the Freeplane [Add-Ons (install)](https://www.freeplane.org/wiki/index.php/Add-ons) page.
 2. follow the instructions in the _Installing and Add-On_ section of the [Add-Ons (install)](https://www.freeplane.org/wiki/index.php/Add-ons) page.
 
 # Java Cryptography Extension (JCE)
