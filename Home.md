@@ -23,7 +23,6 @@ The add-on provides basic news reading and management functionality such as:
 * Marking news items as read / unread
 * Rollup calculation of the number of new (unread) items below a branch in the channel structure
 * Metadata to support custom conditional styles
-* Currently supported formats: RSS, ATOM
 
 ## System Requirements
 
@@ -40,9 +39,9 @@ The add-on provides basic news reading and management functionality such as:
   * [[Styling Item, Channel and Group Nodes]]
   
 * **Reporting defects and feature requests**: If you think the _WetHat Newsreader_ does not work as it should,
-  please go to the [[Newsreader Troubleshooting]] page and check for a known solution.
+  please go to the [[Newsreader Troubleshooting]] page and check for a known solution or restriction.
   In case you want a new feature, or have an idea how to improve the newsreader, please create
-  a new [Issue](https://github.com/WetHat/freeplane-addon-newsreader/issues).
+  a new [issue](https://github.com/WetHat/freeplane-addon-newsreader/issues).
 
 ## Screenshot
 

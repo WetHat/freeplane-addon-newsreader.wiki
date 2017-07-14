@@ -12,6 +12,12 @@ the failing channel by its special formatting and note text:
 
 ![Failing Channel](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/FailingChannel.png)
 
+# Known Restrictions
+
+* Currently supported formats: RSS, ATOM with utf-8 character encoded.
+* Not redirection supported. Feed urls must directly point to the feed source.
+* No authentication supported. Feeds must be publicly accessible
+
 # Known Issues
 
 ## javax.net.ssl.SSLHandshakeException: Received fatal alert: handshake_failure on updating a news channel
