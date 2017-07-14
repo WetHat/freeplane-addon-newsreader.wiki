@@ -22,7 +22,7 @@ To hide the attributes you can use the Freeplane _Attribute Manager_ in the foll
  # Creating node specific, styles
  
  In this chapter we are going to demonstrate how to generate conditional styles which change the appearance of
- nodes in the news and channel hierarchy dendepenting on the number or unread items.
+ nodes in the news and channel hierarchy dendepending on the number or unread items.
  
  TO BE WRITTEN 
    
