@@ -1,4 +1,4 @@
-To read the news content of an news items, click on the node's link to open the accociated article
+To read the news content of an news items, click on the node's link to open the associated article
 on the web, or open the note window to see the downloaded news content:
       
 ![Item content](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/ItemDetails.png)
