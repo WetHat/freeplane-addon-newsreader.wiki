@@ -22,7 +22,11 @@ To hide the attributes you can use the Freeplane _Attribute Manager_ in the foll
 # Creating node specific, styles
  
 In this chapter we are going to demonstrate how to generate conditional styles which change the appearance of
-nodes in the news and channel hierarchy depending on the number or unread items. To support conditional styling
+nodes in the news and channel hierarchy depending on the number or unread items.
+
+For a tutorial on conditional styles watch _zipizap_'s [Conditional Styles](https://youtu.be/ayfifHlbyjc) video tutorial.
+ 
+To support conditional styling
 each node of the newschannel hierarch has a _Node Type_ attribute with one of the values: `RSSitem`, `RSSchannel`,
 or `RSSchannelGroup`.
  
@@ -33,3 +37,10 @@ or `RSSchannelGroup`.
    * For nodes of type `RSSItem`: _RSSitem_ and _RSSitemRead_
    * For nodes of type `RSSchannel`: _RSSchannel_ and _RSSchannelNoNews_
    * For nodes of type `RSSchannelGroup`: _RSSchannelGroup_ and _RSSchannelGroupNoNews_
+
+2. Open the _Manage conditional styles for map_ dialog:
+   `Format->Manage Styles->Manage conditional styles for map`
+   
+3. Create conditions and assign them to styles like so:
+
+   ![Conditional styles](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/COnditionalStyles.png)
