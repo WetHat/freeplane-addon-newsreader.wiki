@@ -43,4 +43,4 @@ or `RSSchannelGroup`.
    
 3. Create conditions and assign them to styles like so:
 
-   ![Conditional styles](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/COnditionalStyles.png)
+   ![Conditional styles](https://github.com/WetHat/freeplane-addon-newsreader/wiki/images/ConditionalStyles.png)
